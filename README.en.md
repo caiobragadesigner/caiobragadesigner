@@ -1,153 +1,147 @@
-# Hi, I'm Caio Braga 👋
-
-### 🧠 Product Designer | UX/UI Designer | Design Systems | AI Design | Business Design
-
 <div align="right">
-  <a href="README.md"><kbd><span>🇧🇷</span> Ler em Português</kbd></a>
-  <kbd><span>🇺🇸</span> <strong>Reading in English</strong></kbd>
-  <a href="README.es.md"><kbd><span>🇪🇸</span> Leer en Español</kbd></a>
+  <a href="README.md">Português</a> · <strong>English</strong> · <a href="README.es.md">Español</a>
 </div>
 
+# Caio Braga
+
+**Senior Product Designer who takes products from research to deploy.**
+Design Systems · UX/UI · AI-assisted Design · Front-end
+
+For 14 years I've been turning complexity into clear, functional products across fintech, crypto EdTech and insurance. I work the whole cycle: discovery, research, systems, prototyping, code and release. I care about getting it right and leaving teams better than I found them.
+
+I'm currently a **Senior Product Designer at AVLA Seguros**, studying for an **MBA in UX Design, Information Architecture and Usability** at Instituto Infnet, and running an independent practice of websites, platforms and apps that I design and build myself.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-caiobraga.net-000000?style=flat-square&logo=framer&logoColor=white)](https://caiobraga.net)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-caiobragadesigner-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/caiobragadesigner)
+[![Email](https://img.shields.io/badge/Email-designer@caiobraga.net-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:designer@caiobraga.net)
+
 ---
 
-<p align="center">
-  <a href="#-about-me">About Me</a> •
-  <a href="#-languages">Languages</a> •
-  <a href="#-education">Education</a> •
-  <a href="#-licenses--certifications">Certifications</a> •
-  <a href="#-design-toolkit">Toolkit</a> •
-  <a href="#-skills--proficiency">Skills</a> •
-  <a href="#-case-studies">Cases</a> •
-  <a href="#-lets-connect">Contact</a>
+## By the numbers
+
+| 14 years | 18 projects | 20+ | 5 skills |
+| :---: | :---: | :---: | :---: |
+| in product design | maintained in 2026 | websites, platforms and apps shipped | written for Claude Code |
+
+The work ranges from corporate websites and landing pages to membership platforms, student portals with admin dashboards, a PWA CRM and a personal finance app. Design, front-end and deployment are all mine.
+
+---
+
+## Selected case studies
+
+| Case | Outcome |
+| :--- | :--- |
+| **[CCA® · Brazil's first regulated crypto certification](https://caiobragadesigner.framer.website/works/cca)** | 96% student satisfaction · 0.17% churn · 1,200+ certified professionals |
+| **[BlockTrends App · crypto education platform](https://caiobragadesigner.framer.website/works/btapp)** | 27k+ students · 501k+ active users · group-wide design system |
+| **[CriptoMasterClass · visual design](https://caiobragadesigner.framer.website/works/cmc)** | Sales 23% above market benchmark |
+| **[QR Capital website · UX/UI](https://caiobragadesigner.framer.website/works/qrcapital)** | Consistent identity across every digital touchpoint of the holding |
+| **[Designianos · technical English for designers](https://caiobragadesigner.framer.website/works/designianos)** | Shipped product, backed by full research with real users |
+
+---
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,astro,nextjs,react,ts,tailwind,firebase,vercel,threejs,python,notion,github&perline=12" alt="Figma, Astro, Next.js, React, TypeScript, Tailwind, Firebase, Vercel, Three.js, Python, Notion, GitHub" />
 </p>
 
----
-
-### 🔍 About Me
-
-Product Designer with 14 years turning complexity into clear, functional products. I work the full cycle: research, systems, prototyping, and delivery, across fintech, crypto EdTech, and insurance. I care about getting things right and leaving teams in better shape than I found them.
-
-Graduated in Digital Graphic Design with a UX/UI focus from Instituto Infnet, top of my class with a 99.8% GPA.
-
-- 🔭 Currently working as **Product Designer at AVLA Seguros**
-- 📍 Based in Brazil
-- 🛠️ Building with **Figma · Claude · Framer**
-- 👨‍👩‍👧‍👧 Husband and father of two daughters
-- 💬 Ask me about:
-  - Product Design and Design Systems
-  - High-fidelity prototyping
-  - UX Research and Discovery
-  - AI Engineering applied to design
-  - Insurance, Fintech and EdTech
-  - Claude Code + Figma MCP
-
----
-
-### 🌐 Languages
-
-| 🇧🇷 Portuguese | 🇺🇸 English | 🇪🇸 Spanish |
-| :---: | :---: | :---: |
-| **Native** | **Intermediate (B1)** | **Basic** |
-| <img src="https://img.shields.io/badge/100%25-000000?style=flat-square" width="120"> | <img src="https://img.shields.io/badge/60%25-454545?style=flat-square" width="120"> | <img src="https://img.shields.io/badge/30%25-8A8A8A?style=flat-square" width="120"> |
-| _Full Fluency_ | _Business & Tech — in progress_ | _Conversational Corporate_ |
-
----
-
-### 🎓 Education
-
-| Institution | Degree | Period | Status |
-| :--- | :--- | :--- | :--- |
-| **Instituto Infnet** | B.A. in Digital Graphic Design (UX/UI) | Oct 2022 — Dec 2025 | ✅ Completed |
-| **Design Circuit** | UX/UI, Product Design, Prototyping and Research Program | Jun 2025 — Jul 2026 | 🔄 In progress |
-| **Instituto Infnet** | MBA in UX/UI and Product Design with AI | Jul 2026 — Jul 2027 | 🔄 In progress |
-
----
-
-### 📜 Licenses & Certifications
-
-* 🤖 **AI Creation Workshop: Claude + Figma** – Tera | Jun 2026 | [🔗 View Credential](https://drive.google.com/file/d/1sKN-1xQW_J7G6eWFZWJGulSwPOb5C4sI/view)
-* 🏛️ **Atlas Brand System Workshop** – Overlens | May 2026 | [🔗 View Credential](https://drive.google.com/file/d/16T1HYR0FzosY_QLFcTDdDyAE2yAxAvdp/view?usp=sharing)
-* 🧪 **UX/UI: Testing Interfaces with Heuristic Evaluation** – LinkedIn Learning | Jan 2026 | [🔗 View Credential](https://www.linkedin.com/learning/certificates/686a69f5188125a0925129778e8f7bb016d7fddd7ea952493d290a063f4d2020)
-* 🔧 **Project Management Tools in Practice** – Instituto Infnet | Oct 2025 | [🔗 View Credential](https://drive.google.com/file/d/1NYsMu_zaRJkX1gO-fUZRQ30QEqqS6SBE/view)
-* 🚀 **Infnet Without Borders: Careers Abroad** – Instituto Infnet | Aug 2025 | [🔗 View Credential](https://drive.google.com/file/d/1_mEILy_nopmYZmenaMrAH5yHDSykt2Mf/view)
-* 🌍 **Global Career: From Resume to Visa** – Instituto Infnet | Jun 2025 | [🔗 View Credential](https://drive.google.com/file/d/1u4Tinwf2gTPkXECMpUpvjXti0S9OjRAp/view)
-* 🤝 **100 Mentorship Minutes** – ADPList | Jun 2025 | [🔗 View Credential](https://adplist.org/certifications/270345)
-* 🌐 **Google AI Essentials** – Coursera / Google | May 2025 | [🔗 View Credential](https://www.credly.com/badges/0bdbdd1d-3fca-449f-a495-8f21c6ad44e3/public_url)
-* 📱 **Mobile-First: From Concept to Modern Development** – Instituto Infnet | May 2025 | [🔗 View Credential](https://drive.google.com/file/d/15EorLywRUu80RIn_hri4OnKl4Vu89nXT/view)
-* 🌏 **Global Career: Soft Skills, Strategy and International Networking** – Instituto Infnet | May 2025 | [🔗 View Credential](https://drive.google.com/file/d/1zavT9m8PCulC3pgdq9QRYv4KK-w230if/view)
-* 🎨 **ID Lab: Visual Identity Workshop** – ID Class | Mar 2024 | [🔗 View Credential](https://drive.google.com/file/d/1hM1Elx4i3EFKkW7-vaEGVVfa2IVXFz9-/view)
-* 🧠 **Mobile Usability Testing Through the Lens of Neuroscience** – Instituto Infnet | May 2024 | [🔗 View Credential](https://drive.google.com/file/d/1SrvwF7OxVMyyXaHNhskGDa4bpQ9Rd5ij/view)
-* 🎓 **Web UX Design Teaching Assistant** – Instituto Infnet | Jan 2024 | [🔗 View Credential](https://drive.google.com/file/d/1Y6NxVuUqM-nLTLnA26Aj9vRyxozoB5T9/view)
-* 📐 **Design System Documentation** – TheStarter | Oct 2022 | [🔗 View Credential](https://drive.google.com/file/d/1ORGR2o7XrFLzGB_U2KMVufGY3EJd1hZP/view)
-* 🖌️ **Illustrator with Focus on Visual Identity** – Estúdio Kimura | Oct 2022 | [🔗 View Credential](https://drive.google.com/file/d/1ZTXTNUaOlPHfylq84h9IbfCSC-4sk9gV/view)
-* 🧩 **Foundations of User Experience (UX) Design** – Google | Oct 2022 | 🔗 _Link coming soon_
-* 💡 **The Five-Step Creative Process** – LinkedIn | Oct 2022 | [🔗 View Credential](https://www.linkedin.com/learning/certificates/1c5049013e9db879b3fd82464f19c1541e5f5942d53e05d08308fedf411050be)
-* 🗣️ **How to Communicate Your Ideas at Work** – LinkedIn | Oct 2022 | [🔗 View Credential](https://www.linkedin.com/learning/certificates/63ef60d0719d0f4c37a271f9cca347a6e5a93df412f746fb0ee56b8a471414c5)
-* 📦 **Intensive: Breaking into the Digital Products Market** – EBAC | Apr 2022 | [🔗 View Credential](https://lms.ebaconline.com.br/certs/validate/61740-00269-81789-35681)
-
----
-
-### 🔧 Design Toolkit
-
-| Category | Tools / Methodologies |
+| Area | Tools |
 | :--- | :--- |
-| **Design & Prototyping** | `Figma`, `Framer`, `Protopie` |
-| **Design Systems** | `Figma Libraries`, `Tokens Studio`, `Storybook` |
-| **Research & Discovery** | `Maze`, `Hotjar`, `FigJam`, `Notion` |
-| **AI Applied to Design** | `Claude`, `ChatGPT`, `Midjourney`, `Galileo AI` |
-| **AI Engineering** | `Claude Code`, `Cursor`, `GitHub Copilot`, `v0` |
-| **Handoff & Management** | `Jira`, `Linear`, `Asana`, `Zeplin` |
-| **Visual & Branding** | `Illustrator`, `Photoshop`, `Canva` |
-| **Frameworks** | `Double Diamond`, `Atomic Design`, `Jobs to Be Done`, `Design Sprints` |
+| **Design** | Figma, Framer, Protopie, FigJam, Illustrator, Photoshop |
+| **Design Systems** | Figma Libraries and Variables, Tokens Studio, Storybook, Code Connect, DESIGN.md |
+| **Front-end** | Astro, Next.js 16, React 19, TypeScript, Tailwind, hand-written CSS |
+| **Motion and 3D** | GSAP, Three.js, Framer Motion |
+| **Back-end and data** | Firebase (Firestore and Auth), cron jobs, push notifications, transactional email |
+| **Deploy and quality** | Vercel, GitHub, PWA, Playwright, Lighthouse, accessibility audits |
+| **Research** | Maze, Hotjar, interviews, usability testing, heuristic evaluation |
+| **Methods** | Double Diamond, Jobs to Be Done, Atomic Design, Design Sprint |
 
 ---
 
-### 📈 Skills & Proficiency
+## AI-assisted design: skills and harness
 
-| Skill | Level | % |
-| --- | --- | --- |
-| **Product Design (UX/UI)** | <img src="https://geps.dev/progress/95?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="95%"> | 95% |
-| **High-Fidelity Prototyping** | <img src="https://geps.dev/progress/95?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="95%"> | 95% |
-| **Design Technical Leadership** | <img src="https://geps.dev/progress/90?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="90%"> | 90% |
-| **Design Systems** | <img src="https://geps.dev/progress/85?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="85%"> | 85% |
-| **Visual Design & Branding** | <img src="https://geps.dev/progress/85?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="85%"> | 85% |
-| **UX Research & Discovery** | <img src="https://geps.dev/progress/80?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="80%"> | 80% |
-| **AI Applied to Design** | <img src="https://geps.dev/progress/80?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="80%"> | 80% |
-| **AI Engineering (Claude Code, v0, Cursor)** | <img src="https://geps.dev/progress/80?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="80%"> | 80% |
-| **English (Business & Tech)** | <img src="https://geps.dev/progress/60?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="60%"> | 60% |
-| **Spanish (Functional Communication)** | <img src="https://geps.dev/progress/30?dangerColor=BA2C34&warningColor=F9F2AD&successColor=68E070" width="150" alt="30%"> | 30% |
+I use **Claude Code as my working environment**, with my own method so the AI executes my direction instead of inventing its own.
 
----
+**Skills I wrote**
 
-### 📁 Case Studies
+| Skill | What it does |
+| :--- | :--- |
+| **[caio-design-system-maker](https://github.com/caiobragadesigner/caio-design-system-maker)** | A 7-step method to create, audit and document design systems, from discovery to DESIGN.md. Open source. |
+| **site-institucional-premium** | From auditing the current site to launch: references, direction, build, audit and refinement |
+| **projects-documentation** | Syncs every active project to Notion, one page per project |
+| **weekly-review** | Builds the weekly overview in Notion from daily notes |
+| **ouvir-audio** | Transcribes and summarizes client audio and video in Portuguese |
 
-* **<a href="https://caiobragadesigner.framer.website/works/cca" target="_blank">CCA® — Brazil's First Regulated Crypto Certification</a>**
-    * *Impact:* 96% student satisfaction · 0.17% churn · 1,200+ professionals certified
-* **<a href="https://caiobragadesigner.framer.website/works/designianos" target="_blank">Designianos — Technical English Platform for Designers</a>**
-    * *Impact:* Fully functional product delivered · Complete UX research with real target audience
-* **<a href="https://caiobragadesigner.framer.website/works/qrcapital" target="_blank">QR Capital Website — UX/UI Design</a>**
-    * *Impact:* Cohesive identity across all digital touchpoints of the holding
-* **<a href="https://caiobragadesigner.framer.website/works/btapp" target="_blank">BlockTrends App — Crypto EdTech Platform</a>**
-    * *Impact:* 27k+ students · 501k+ active users · Design System for the entire holding
-* **<a href="https://caiobragadesigner.framer.website/works/cmc" target="_blank">CriptoMasterClass — Visual Design</a>**
-    * *Impact:* Sales performance 23% above market benchmark
+**Harness**
+
+- **Session continuity:** every project has a `CLAUDE.md` with permanent rules and an `ESTADO.md` with where we stopped, the next step and who we're waiting on.
+- **Hooks** at session start, after each tool call and at the end of every turn.
+- **Subagents** for finish review, motion review and design system documentation.
+- **MCPs:** Figma, Notion, Vercel, Google Workspace and Playwright.
+- **Third-party skills in the base:** impeccable, Apple HIG, Emil Kowalski's design engineering and Figma's official skills.
 
 ---
 
-### 📊 GitHub Stats
+## Currently studying
 
-![](https://komarev.com/ghpvc/?username=caiobragadesigner&color=blue&style=flat-square&label=PROFILE+VIEWS)
+**MBA in UX Design, Information Architecture and Usability · Instituto Infnet**
+Current course: **Interaction Design with AI**. Project on buying beauty and health products online: user modeling (persona, goals and mental model), problem, vision and experience strategy, plus AS-IS, TO-BE and future journey maps.
 
 ---
 
-### 📫 Let's Connect
+## Education
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-caiobraga.net-000000?style=for-the-badge&logo=framer&logoColor=white)](https://caiobraga.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/caiobragadesigner)
+| Institution | Program | Period |
+| :--- | :--- | :--- |
+| **Instituto Infnet** | MBA in UX Design, Information Architecture and Usability | Jul 2026 to Jul 2027 (in progress) |
+| **Design Circuit** | UX/UI, Product Design, Prototyping and Research program | Jun 2025 to Jul 2026 |
+| **Instituto Infnet** | Bachelor's in Graphic and Digital Design (UX/UI), top of the class with a 99.8% GPA | Oct 2022 to Dec 2025 |
+
+<details>
+<summary><strong>Licenses and certifications (19)</strong></summary>
+
+<br>
+
+| Certification | Issuer | Date | |
+| :--- | :--- | :--- | :---: |
+| AI Creation Workshop: Claude + Figma | Tera | Jun 2026 | [View](https://drive.google.com/file/d/1sKN-1xQW_J7G6eWFZWJGulSwPOb5C4sI/view) |
+| Atlas Brand System Workshop | Overlens | May 2026 | [View](https://drive.google.com/file/d/16T1HYR0FzosY_QLFcTDdDyAE2yAxAvdp/view?usp=sharing) |
+| UX/UI: Testing Interfaces with Heuristic Evaluation | LinkedIn Learning | Jan 2026 | [View](https://www.linkedin.com/learning/certificates/686a69f5188125a0925129778e8f7bb016d7fddd7ea952493d290a063f4d2020) |
+| Project Management Tools in Practice | Instituto Infnet | Oct 2025 | [View](https://drive.google.com/file/d/1NYsMu_zaRJkX1gO-fUZRQ30QEqqS6SBE/view) |
+| Infnet Without Borders: Careers Abroad | Instituto Infnet | Aug 2025 | [View](https://drive.google.com/file/d/1_mEILy_nopmYZmenaMrAH5yHDSykt2Mf/view) |
+| Global Career: From Resume to Visa | Instituto Infnet | Jun 2025 | [View](https://drive.google.com/file/d/1u4Tinwf2gTPkXECMpUpvjXti0S9OjRAp/view) |
+| 100 Mentorship Minutes | ADPList | Jun 2025 | [View](https://adplist.org/certifications/270345) |
+| Google AI Essentials | Coursera / Google | May 2025 | [View](https://www.credly.com/badges/0bdbdd1d-3fca-449f-a495-8f21c6ad44e3/public_url) |
+| Mobile-First: From Concept to Modern Development | Instituto Infnet | May 2025 | [View](https://drive.google.com/file/d/15EorLywRUu80RIn_hri4OnKl4Vu89nXT/view) |
+| Global Career: Soft Skills, Strategy and International Networking | Instituto Infnet | May 2025 | [View](https://drive.google.com/file/d/1zavT9m8PCulC3pgdq9QRYv4KK-w230if/view) |
+| ID Lab: Visual Identity Workshop | ID Class | Mar 2024 | [View](https://drive.google.com/file/d/1hM1Elx4i3EFKkW7-vaEGVVfa2IVXFz9-/view) |
+| Mobile Usability Testing Through the Lens of Neuroscience | Instituto Infnet | May 2024 | [View](https://drive.google.com/file/d/1SrvwF7OxVMyyXaHNhskGDa4bpQ9Rd5ij/view) |
+| Web UX Design Teaching Assistant | Instituto Infnet | Jan 2024 | [View](https://drive.google.com/file/d/1Y6NxVuUqM-nLTLnA26Aj9vRyxozoB5T9/view) |
+| Design System Documentation | TheStarter | Oct 2022 | [View](https://drive.google.com/file/d/1ORGR2o7XrFLzGB_U2KMVufGY3EJd1hZP/view) |
+| Illustrator with Focus on Visual Identity | Estúdio Kimura | Oct 2022 | [View](https://drive.google.com/file/d/1ZTXTNUaOlPHfylq84h9IbfCSC-4sk9gV/view) |
+| Foundations of User Experience (UX) Design | Google | Oct 2022 |  |
+| The Five-Step Creative Process | LinkedIn Learning | Oct 2022 | [View](https://www.linkedin.com/learning/certificates/1c5049013e9db879b3fd82464f19c1541e5f5942d53e05d08308fedf411050be) |
+| How to Communicate Your Ideas at Work | LinkedIn Learning | Oct 2022 | [View](https://www.linkedin.com/learning/certificates/63ef60d0719d0f4c37a271f9cca347a6e5a93df412f746fb0ee56b8a471414c5) |
+| Intensive: Breaking into the Digital Products Market | EBAC | Apr 2022 | [View](https://lms.ebaconline.com.br/certs/validate/61740-00269-81789-35681) |
+
+</details>
+
+---
+
+## Languages
+
+**Portuguese** native · **English** intermediate (B1), growing toward business and tech fluency · **Spanish** basic, conversational
+
+---
+
+## Let's talk
+
+Open to conversations about Product Design, Design Systems and AI-assisted design, and to projects in insurance, fintech and education.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=framer&logoColor=white)](https://caiobraga.net)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/caiobragadesigner)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:designer@caiobraga.net)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/caiobragadesigner)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](http://wa.me/5585981509581)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5585981509581)
 
----
-
-> *"Design is the bridge between intention and outcome."*
+<sub>São Paulo, Brazil · husband and father of two princesses</sub>
