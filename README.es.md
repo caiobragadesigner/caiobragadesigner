@@ -37,6 +37,7 @@ Los proyectos van de sitios institucionales y landing pages a plataformas de mie
 | **[CriptoMasterClass · diseño visual](https://caiobragadesigner.framer.website/works/cmc)** | Ventas 23% por encima del benchmark del mercado |
 | **[Sitio web QR Capital · UX/UI](https://caiobragadesigner.framer.website/works/qrcapital)** | Identidad coherente en todos los puntos de contacto digitales del holding |
 | **[Designianos · inglés técnico para diseñadores](https://caiobragadesigner.framer.website/works/designianos)** | Producto entregado, con research completo junto al público real |
+| **[Instituto Kuba · branding académico](https://caiobragadesigner.framer.website/works/kuba)** | Extensión de la marca Kuba Áudio hacia un instituto social de educación musical: concepto, sistema de logo, paleta, tipografía y brandbook completo |
 
 ---
 

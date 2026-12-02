@@ -37,6 +37,7 @@ The work ranges from corporate websites and landing pages to membership platform
 | **[CriptoMasterClass · visual design](https://caiobragadesigner.framer.website/works/cmc)** | Sales 23% above market benchmark |
 | **[QR Capital website · UX/UI](https://caiobragadesigner.framer.website/works/qrcapital)** | Consistent identity across every digital touchpoint of the holding |
 | **[Designianos · technical English for designers](https://caiobragadesigner.framer.website/works/designianos)** | Shipped product, backed by full research with real users |
+| **[Instituto Kuba · academic branding](https://caiobragadesigner.framer.website/works/kuba)** | Brand extension of Kuba Áudio into a music education social institute: concept, logo system, palette, typography and full brandbook |
 
 ---
 
