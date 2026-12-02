@@ -31,6 +31,7 @@ The work ranges from corporate websites and landing pages to membership platform
 
 | Case | Outcome |
 | :--- | :--- |
+| **[Surfbee · autonomous water measurement vehicles (Australia)](https://www.surfbee.io)** | Corporate website redesign, new knowledge base and Surfbee Hive, a lead and editorial management app. Design and code |
 | **[CCA® · Brazil's first regulated crypto certification](https://caiobragadesigner.framer.website/works/cca)** | 96% student satisfaction · 0.17% churn · 1,200+ certified professionals |
 | **[BlockTrends App · crypto education platform](https://caiobragadesigner.framer.website/works/btapp)** | 27k+ students · 501k+ active users · group-wide design system |
 | **[CriptoMasterClass · visual design](https://caiobragadesigner.framer.website/works/cmc)** | Sales 23% above market benchmark |

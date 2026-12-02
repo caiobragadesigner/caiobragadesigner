@@ -31,6 +31,7 @@ Os projetos vão de sites institucionais e landing pages a plataformas de membro
 
 | Case | Resultado |
 | :--- | :--- |
+| **[Surfbee · veículos autônomos de medição de água (Austrália)](https://www.surfbee.io)** | Redesign do site institucional, nova base de conhecimento e Surfbee Hive, painel de leads e gestão editorial. Design e código |
 | **[CCA® · primeira certificação de cripto regulada do Brasil](https://caiobragadesigner.framer.website/works/cca)** | 96% de satisfação · 0,17% de churn · +1.200 profissionais certificados |
 | **[BlockTrends App · plataforma educacional de cripto](https://caiobragadesigner.framer.website/works/btapp)** | +27 mil alunos · +501 mil usuários ativos · design system da holding |
 | **[CriptoMasterClass · visual design](https://caiobragadesigner.framer.website/works/cmc)** | Vendas 23% acima do benchmark do mercado |
