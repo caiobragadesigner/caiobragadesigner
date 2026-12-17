@@ -4,7 +4,7 @@
 
 # Caio Braga
 
-**Senior Product Designer que leva o produto do research ao deploy.**
+**Senior Product Designer que leva o produto do research ao deploy.**<br>
 Design Systems · UX/UI · Design com IA · Front-end
 
 Há 14 anos transformo complexidade em produtos claros e funcionais, em fintech, EdTech de cripto e seguros. Trabalho o ciclo inteiro: discovery, research, sistemas, prototipação, código e publicação. Me importo em acertar e em deixar os times melhores do que os encontrei.
@@ -88,7 +88,7 @@ Uso o **Claude Code como ambiente de trabalho**, com método próprio para que a
 
 ## Estudando agora
 
-**MBA em UX Design, Arquitetura da Informação e Usabilidade · Instituto Infnet**
+**MBA em UX Design, Arquitetura da Informação e Usabilidade · Instituto Infnet**<br>
 Disciplina atual: **Design de Interação com IA**. Projeto em grupo: redesign de um e-commerce de beleza com IA explicável sob demanda, da modelagem de usuários e da estratégia de experiência aos mapas AS-IS e TO-BE, com 11 telas de wireframe que cobrem o fluxo principal, os alternativos e as exceções.
 
 ---
