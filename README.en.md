@@ -19,7 +19,7 @@ I'm currently a **Senior Product Designer at AVLA Seguros**, studying for an **M
 
 ## By the numbers
 
-| 14 years | 18 projects | 20+ | 5 skills |
+| 14 years | 20 projects | 20+ | 5 skills |
 | :---: | :---: | :---: | :---: |
 | in product design | maintained in 2026 | websites, platforms and apps shipped | written for Claude Code |
 
@@ -31,7 +31,8 @@ The work ranges from corporate websites and landing pages to membership platform
 
 | Case | Outcome |
 | :--- | :--- |
-| **[Surfbee · autonomous water measurement vehicles (Australia)](https://www.surfbee.io)** | Corporate website redesign, new knowledge base and Surfbee Hive, a lead and editorial management app. Design and code |
+| **[Surfbee · autonomous water measurement vehicles (Australia)](https://www.surfbee.io)** | Corporate website redesign, new knowledge base and Surfbee Hive, a lead and editorial management app. Website and app both live. Design and code |
+| **[Astroline · international logistics](https://astroline.com.br)** | New corporate website in Portuguese, English and Spanish, live since December 2026. Design and code, with Astro, GSAP and Three.js |
 | **[CCA® · Brazil's first regulated crypto certification](https://caiobragadesigner.framer.website/works/cca)** | 96% student satisfaction · 0.17% churn · 1,200+ certified professionals |
 | **[BlockTrends App · crypto education platform](https://caiobragadesigner.framer.website/works/btapp)** | 27k+ students · 501k+ active users · group-wide design system |
 | **[CriptoMasterClass · visual design](https://caiobragadesigner.framer.website/works/cmc)** | Sales 23% above market benchmark |
@@ -44,7 +45,7 @@ The work ranges from corporate websites and landing pages to membership platform
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,astro,nextjs,react,ts,tailwind,firebase,vercel,threejs,python,notion,github&perline=12" alt="Figma, Astro, Next.js, React, TypeScript, Tailwind, Firebase, Vercel, Three.js, Python, Notion, GitHub" />
+  <img src="https://skillicons.dev/icons?i=figma,astro,nextjs,react,ts,tailwind,firebase,supabase,vercel,threejs,python,notion,github&perline=13" alt="Figma, Astro, Next.js, React, TypeScript, Tailwind, Firebase, Supabase, Vercel, Three.js, Python, Notion, GitHub" />
 </p>
 
 | Area | Tools |
@@ -52,9 +53,10 @@ The work ranges from corporate websites and landing pages to membership platform
 | **Design** | Figma, Framer, Protopie, FigJam, Illustrator, Photoshop |
 | **Design Systems** | Figma Libraries and Variables, Tokens Studio, Storybook, Code Connect, DESIGN.md |
 | **Front-end** | Astro, Next.js 16, React 19, TypeScript, Tailwind, hand-written CSS |
-| **Motion and 3D** | GSAP, Three.js, Framer Motion |
-| **Back-end and data** | Firebase (Firestore and Auth), cron jobs, push notifications, transactional email |
-| **Deploy and quality** | Vercel, GitHub, PWA, Playwright, Lighthouse, accessibility audits |
+| **Mobile** | React Native and Expo (app in development), PWA |
+| **Motion and 3D** | GSAP, Three.js |
+| **Back-end and data** | Firebase (Firestore and Auth), Supabase, cron jobs, push notifications, transactional email |
+| **Deploy and quality** | Vercel, GitHub, Playwright, Lighthouse, accessibility audits |
 | **Research** | Maze, Hotjar, interviews, usability testing, heuristic evaluation |
 | **Methods** | Double Diamond, Jobs to Be Done, Atomic Design, Design Sprint |
 
@@ -69,7 +71,7 @@ I use **Claude Code as my working environment**, with my own method so the AI ex
 | Skill | What it does |
 | :--- | :--- |
 | **[caio-design-system-maker](https://github.com/caiobragadesigner/caio-design-system-maker)** | A 7-step method to create, audit and document design systems, from discovery to DESIGN.md. Open source. |
-| **site-institucional-premium** | From auditing the current site to launch: references, direction, build, audit and refinement |
+| **[site-institucional-premium](https://github.com/caiobragadesigner/caio-design-system-maker/tree/main/skills/site-institucional-premium)** | From auditing the current site to launch: references, direction, build, audit and refinement |
 | **projects-documentation** | Syncs every active project to Notion, one page per project |
 | **weekly-review** | Builds the weekly overview in Notion from daily notes |
 | **ouvir-audio** | Transcribes and summarizes client audio and video in Portuguese |
@@ -79,7 +81,7 @@ I use **Claude Code as my working environment**, with my own method so the AI ex
 - **Session continuity:** every project has a `CLAUDE.md` with permanent rules and an `ESTADO.md` with where we stopped, the next step and who we're waiting on.
 - **Hooks** at session start, after each tool call and at the end of every turn.
 - **Subagents** for finish review, motion review and design system documentation.
-- **MCPs:** Figma, Notion, Vercel, Google Workspace and Playwright.
+- **MCPs:** Figma, Notion, Vercel and Google Workspace.
 - **Third-party skills in the base:** impeccable, Apple HIG, Emil Kowalski's design engineering and Figma's official skills.
 
 ---
@@ -87,7 +89,7 @@ I use **Claude Code as my working environment**, with my own method so the AI ex
 ## Currently studying
 
 **MBA in UX Design, Information Architecture and Usability · Instituto Infnet**
-Current course: **Interaction Design with AI**. Project on buying beauty and health products online: user modeling (persona, goals and mental model), problem, vision and experience strategy, plus AS-IS, TO-BE and future journey maps.
+Current course: **Interaction Design with AI**. Group project: redesigning a beauty e-commerce with on-demand explainable AI, from user modeling and experience strategy to AS-IS and TO-BE maps, with 11 wireframe screens covering the main flow, alternative flows and exceptions.
 
 ---
 

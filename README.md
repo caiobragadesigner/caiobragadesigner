@@ -19,7 +19,7 @@ Hoje sou **Senior Product Designer na AVLA Seguros**, curso o **MBA em UX Design
 
 ## Em números
 
-| 14 anos | 18 projetos | 20+ | 5 skills |
+| 14 anos | 20 projetos | 20+ | 5 skills |
 | :---: | :---: | :---: | :---: |
 | de design de produto | mantidos em 2026 | sites, plataformas e apps publicados | autorais para Claude Code |
 
@@ -31,7 +31,8 @@ Os projetos vão de sites institucionais e landing pages a plataformas de membro
 
 | Case | Resultado |
 | :--- | :--- |
-| **[Surfbee · veículos autônomos de medição de água (Austrália)](https://www.surfbee.io)** | Redesign do site institucional, nova base de conhecimento e Surfbee Hive, painel de leads e gestão editorial. Design e código |
+| **[Surfbee · veículos autônomos de medição de água (Austrália)](https://www.surfbee.io)** | Redesign do site institucional, nova base de conhecimento e Surfbee Hive, painel de leads e gestão editorial. Site e painel no ar. Design e código |
+| **[Astroline · logística internacional](https://astroline.com.br)** | Novo site institucional em português, inglês e espanhol, no ar desde dezembro de 2026. Design e código, com Astro, GSAP e Three.js |
 | **[CCA® · primeira certificação de cripto regulada do Brasil](https://caiobragadesigner.framer.website/works/cca)** | 96% de satisfação · 0,17% de churn · +1.200 profissionais certificados |
 | **[BlockTrends App · plataforma educacional de cripto](https://caiobragadesigner.framer.website/works/btapp)** | +27 mil alunos · +501 mil usuários ativos · design system da holding |
 | **[CriptoMasterClass · visual design](https://caiobragadesigner.framer.website/works/cmc)** | Vendas 23% acima do benchmark do mercado |
@@ -44,7 +45,7 @@ Os projetos vão de sites institucionais e landing pages a plataformas de membro
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,astro,nextjs,react,ts,tailwind,firebase,vercel,threejs,python,notion,github&perline=12" alt="Figma, Astro, Next.js, React, TypeScript, Tailwind, Firebase, Vercel, Three.js, Python, Notion, GitHub" />
+  <img src="https://skillicons.dev/icons?i=figma,astro,nextjs,react,ts,tailwind,firebase,supabase,vercel,threejs,python,notion,github&perline=13" alt="Figma, Astro, Next.js, React, TypeScript, Tailwind, Firebase, Supabase, Vercel, Three.js, Python, Notion, GitHub" />
 </p>
 
 | Área | Ferramentas |
@@ -52,9 +53,10 @@ Os projetos vão de sites institucionais e landing pages a plataformas de membro
 | **Design** | Figma, Framer, Protopie, FigJam, Illustrator, Photoshop |
 | **Design Systems** | Figma Libraries e Variables, Tokens Studio, Storybook, Code Connect, DESIGN.md |
 | **Front-end** | Astro, Next.js 16, React 19, TypeScript, Tailwind, CSS próprio |
-| **Motion e 3D** | GSAP, Three.js, Framer Motion |
-| **Back-end e dados** | Firebase (Firestore e Auth), cron, push, e-mail transacional |
-| **Deploy e qualidade** | Vercel, GitHub, PWA, Playwright, Lighthouse, auditoria de acessibilidade |
+| **Mobile** | React Native e Expo (app em desenvolvimento), PWA |
+| **Motion e 3D** | GSAP, Three.js |
+| **Back-end e dados** | Firebase (Firestore e Auth), Supabase, cron, push, e-mail transacional |
+| **Deploy e qualidade** | Vercel, GitHub, Playwright, Lighthouse, auditoria de acessibilidade |
 | **Research** | Maze, Hotjar, entrevistas, testes de usabilidade, avaliação heurística |
 | **Métodos** | Double Diamond, Jobs to Be Done, Atomic Design, Design Sprint |
 
@@ -69,7 +71,7 @@ Uso o **Claude Code como ambiente de trabalho**, com método próprio para que a
 | Skill | O que faz |
 | :--- | :--- |
 | **[caio-design-system-maker](https://github.com/caiobragadesigner/caio-design-system-maker)** | Método em 7 etapas para criar, auditar e documentar design systems, do discovery ao DESIGN.md. Open source. |
-| **site-institucional-premium** | Do diagnóstico do site atual à publicação: referências, direção, construção, auditoria e refinamento |
+| **[site-institucional-premium](https://github.com/caiobragadesigner/caio-design-system-maker/tree/main/skills/site-institucional-premium)** | Do diagnóstico do site atual à publicação: referências, direção, construção, auditoria e refinamento |
 | **projects-documentation** | Sincroniza todos os projetos em andamento com o Notion, uma página por projeto |
 | **weekly-review** | Gera o overview semanal no Notion a partir das daily notes |
 | **ouvir-audio** | Transcreve e resume áudios e vídeos de clientes em português |
@@ -79,7 +81,7 @@ Uso o **Claude Code como ambiente de trabalho**, com método próprio para que a
 - **Continuidade entre sessões:** cada projeto tem um `CLAUDE.md` com as regras permanentes e um `ESTADO.md` com onde paramos, o próximo passo e quem estamos esperando.
 - **Hooks** no início da sessão, depois de cada ferramenta e no fim de cada turno.
 - **Subagentes** de revisão de acabamento, de motion e de documentação de design system.
-- **MCPs:** Figma, Notion, Vercel, Google Workspace e Playwright.
+- **MCPs:** Figma, Notion, Vercel e Google Workspace.
 - **Skills de terceiros na base:** impeccable, Apple HIG, design engineering de Emil Kowalski e as skills oficiais do Figma.
 
 ---
@@ -87,7 +89,7 @@ Uso o **Claude Code como ambiente de trabalho**, com método próprio para que a
 ## Estudando agora
 
 **MBA em UX Design, Arquitetura da Informação e Usabilidade · Instituto Infnet**
-Disciplina atual: **Design de Interação com IA**. Projeto sobre a compra de produtos de beleza e saúde pela internet: modelagem de usuários (persona, objetivos e modelo mental), problema, visão e estratégia de experiência, e mapas AS-IS, TO-BE e jornada futura.
+Disciplina atual: **Design de Interação com IA**. Projeto em grupo: redesign de um e-commerce de beleza com IA explicável sob demanda, da modelagem de usuários e da estratégia de experiência aos mapas AS-IS e TO-BE, com 11 telas de wireframe que cobrem o fluxo principal, os alternativos e as exceções.
 
 ---
 
