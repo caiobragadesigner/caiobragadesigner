@@ -7,7 +7,7 @@
 **Senior Product Designer who takes products from research to deploy.**<br>
 Design Systems · UX/UI · AI-assisted Design · Front-end
 
-For 14 years I've been turning complexity into clear, functional products across fintech, crypto EdTech and insurance. I work the whole cycle: discovery, research, systems, prototyping, code and release. I care about getting it right and leaving teams better than I found them.
+I have 15 years of experience in Design, turning complexity into clear, functional solutions, including work in fintech, crypto EdTech and insurance. I work the whole cycle: discovery, research, systems, prototyping, code and release. I care about getting it right and leaving teams better than I found them.
 
 I'm currently a **Senior Product Designer at AVLA Seguros**, studying for an **MBA in UX Design, Information Architecture and Usability** at Instituto Infnet, and running an independent practice of websites, platforms and apps that I design and build myself.
 
@@ -19,9 +19,9 @@ I'm currently a **Senior Product Designer at AVLA Seguros**, studying for an **M
 
 ## By the numbers
 
-| 14 years | 20 projects | 20+ | 5 skills |
+| 15 years | 20 projects | 20+ | 5 skills |
 | :---: | :---: | :---: | :---: |
-| in product design | maintained in 2026 | websites, platforms and apps shipped | written for Claude Code |
+| of experience in Design | maintained in 2026 | websites, platforms and apps shipped | written for Claude Code |
 
 The work ranges from corporate websites and landing pages to membership platforms, student portals with admin dashboards, a PWA CRM and a personal finance app. Design, front-end and deployment are all mine.
 

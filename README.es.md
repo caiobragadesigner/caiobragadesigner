@@ -7,7 +7,7 @@
 **Senior Product Designer que lleva el producto del research al deploy.**<br>
 Design Systems · UX/UI · Diseño con IA · Front-end
 
-Desde hace 14 años transformo complejidad en productos claros y funcionales, en fintech, EdTech de cripto y seguros. Trabajo el ciclo completo: discovery, research, sistemas, prototipado, código y publicación. Me importa hacerlo bien y dejar a los equipos mejor de lo que los encontré.
+Tengo 15 años de experiencia en Diseño, transformando complejidad en soluciones claras y funcionales, con paso por fintech, EdTech de cripto y seguros. Trabajo el ciclo completo: discovery, research, sistemas, prototipado, código y publicación. Me importa hacerlo bien y dejar a los equipos mejor de lo que los encontré.
 
 Hoy soy **Senior Product Designer en AVLA Seguros**, curso el **MBA en UX Design, Arquitectura de la Información y Usabilidad** en el Instituto Infnet y mantengo un frente propio de sitios, plataformas y apps que diseño y construyo yo mismo.
 
@@ -19,9 +19,9 @@ Hoy soy **Senior Product Designer en AVLA Seguros**, curso el **MBA en UX Design
 
 ## En números
 
-| 14 años | 20 proyectos | 20+ | 5 skills |
+| 15 años | 20 proyectos | 20+ | 5 skills |
 | :---: | :---: | :---: | :---: |
-| de diseño de producto | mantenidos en 2026 | sitios, plataformas y apps publicados | propias para Claude Code |
+| de experiencia en Diseño | mantenidos en 2026 | sitios, plataformas y apps publicados | propias para Claude Code |
 
 Los proyectos van de sitios institucionales y landing pages a plataformas de miembros, áreas de alumnos con panel administrativo, un CRM en PWA y una app de finanzas. Diseño, front-end y deploy, todo hecho por mí.
 
