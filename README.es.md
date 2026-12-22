@@ -98,9 +98,9 @@ Materia actual: **Diseño de Interacción con IA**. Proyecto en grupo: rediseño
 
 | Institución | Programa | Período |
 | :--- | :--- | :--- |
-| **Instituto Infnet** | MBA en UX Design, Arquitectura de la Información y Usabilidad | jul 2026 a jul 2027 (en curso) |
+| **Instituto Infnet** | MBA en UX Design, Arquitectura de la Información y Usabilidad | ago 2026 a jun 2027 (en curso) |
 | **Design Circuit** | Formación en UX/UI, Product Design, Prototipado e Investigación | jun 2025 a jul 2026 |
-| **Instituto Infnet** | Grado en Diseño Gráfico y Digital (UX/UI), mejor de la promoción con promedio de 99,8% | oct 2022 a dic 2025 |
+| **Instituto Infnet** | Grado en Diseño Gráfico y Digital (UX/UI), mejor de la promoción con promedio de 99,4% | oct 2022 a dic 2025 |
 
 <details>
 <summary><strong>Licencias y certificaciones (19)</strong></summary>

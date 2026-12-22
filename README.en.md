@@ -98,9 +98,9 @@ Current course: **Interaction Design with AI**. Group project: redesigning a bea
 
 | Institution | Program | Period |
 | :--- | :--- | :--- |
-| **Instituto Infnet** | MBA in UX Design, Information Architecture and Usability | Jul 2026 to Jul 2027 (in progress) |
+| **Instituto Infnet** | MBA in UX Design, Information Architecture and Usability | Aug 2026 to Jun 2027 (in progress) |
 | **Design Circuit** | UX/UI, Product Design, Prototyping and Research program | Jun 2025 to Jul 2026 |
-| **Instituto Infnet** | Bachelor's in Graphic and Digital Design (UX/UI), top of the class with a 99.8% GPA | Oct 2022 to Dec 2025 |
+| **Instituto Infnet** | Bachelor's in Graphic and Digital Design (UX/UI), top of the class with a 99.4% GPA | Oct 2022 to Dec 2025 |
 
 <details>
 <summary><strong>Licenses and certifications (19)</strong></summary>

@@ -98,9 +98,9 @@ Disciplina atual: **Design de Interação com IA**. Projeto em grupo: redesign d
 
 | Instituição | Curso | Período |
 | :--- | :--- | :--- |
-| **Instituto Infnet** | MBA em UX Design, Arquitetura da Informação e Usabilidade | jul 2026 a jul 2027 (cursando) |
+| **Instituto Infnet** | MBA em UX Design, Arquitetura da Informação e Usabilidade | ago 2026 a jun 2027 (cursando) |
 | **Design Circuit** | Formação em UX/UI, Product Design, Prototipagem e Pesquisa | jun 2025 a jul 2026 |
-| **Instituto Infnet** | Graduação em Design Gráfico e Digital (UX/UI), destaque da turma com coeficiente de 99,8% | out 2022 a dez 2025 |
+| **Instituto Infnet** | Graduação em Design Gráfico e Digital (UX/UI), destaque da turma com coeficiente de 99,4% | out 2022 a dez 2025 |
 
 <details>
 <summary><strong>Licenças e certificações (19)</strong></summary>
