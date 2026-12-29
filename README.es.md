@@ -20,9 +20,9 @@ Hoy soy **Senior Product Designer en AVLA Seguros**, curso el **MBA en UX Design
 
 ## En números
 
-| 15 años | 20 proyectos | 20+ | 5 skills |
+| 15 años | 20 proyectos | 20+ | 7 skills |
 | :---: | :---: | :---: | :---: |
-| de experiencia en Diseño | mantenidos en 2026 | sitios, plataformas y apps publicados | propias para Claude Code |
+| de experiencia en Diseño | en mantenimiento | sitios, plataformas y apps publicados | propias para Claude Code |
 
 Los proyectos van de sitios institucionales y landing pages a plataformas de miembros, áreas de alumnos con panel administrativo, un CRM en PWA y una app de finanzas. Diseño, front-end y deploy, todo hecho por mí.
 
@@ -32,14 +32,18 @@ Los proyectos van de sitios institucionales y landing pages a plataformas de mie
 
 | Caso | Resultado |
 | :--- | :--- |
-| **[Surfbee · vehículos autónomos de medición de agua (Australia)](https://www.surfbee.io)** | Rediseño del sitio institucional, nueva base de conocimiento y Surfbee Hive, panel de leads y gestión editorial. Sitio y panel en línea. Diseño y código |
-| **[Astroline · logística internacional](https://astroline.com.br)** | Nuevo sitio institucional en portugués, inglés y español, en línea desde diciembre de 2026. Diseño y código, con Astro, GSAP y Three.js |
+| **[Surfbee · vehículos autónomos de medición de agua (Australia)](https://caiobragadesigner.framer.website/works/surfbee)** | Rediseño del sitio institucional, nueva base de conocimiento y Surfbee Hive, panel de leads y gestión editorial. Sitio y panel en línea. Diseño y código. [Ver el sitio](https://www.surfbee.io) |
+| **[Astroline · logística internacional](https://caiobragadesigner.framer.website/works/astroline)** | Nuevo sitio institucional en portugués, inglés y español, en línea desde diciembre de 2026. Diseño y código, con Astro, GSAP y Three.js. [Ver el sitio](https://astroline.com.br) |
+| **[Divinamente · salud mental y fe cristiana](https://caiobragadesigner.framer.website/works/divinamente)** | Cursos, clínica, comunidad, eventos y tienda, antes en tres direcciones, reunidos en un solo sitio, en línea desde octubre de 2026. Investigación, design system y código |
 | **[CCA® · primera certificación de cripto regulada de Brasil](https://caiobragadesigner.framer.website/works/cca)** | 96% de satisfacción · 0,17% de churn · +1.200 profesionales certificados |
 | **[BlockTrends App · plataforma educativa de cripto](https://caiobragadesigner.framer.website/works/btapp)** | +27 mil alumnos · +501 mil usuarios activos · design system del holding |
 | **[CriptoMasterClass · diseño visual](https://caiobragadesigner.framer.website/works/cmc)** | Ventas 23% por encima del benchmark del mercado |
 | **[Sitio web QR Capital · UX/UI](https://caiobragadesigner.framer.website/works/qrcapital)** | Identidad coherente en todos los puntos de contacto digitales del holding |
 | **[Designianos · inglés técnico para diseñadores](https://caiobragadesigner.framer.website/works/designianos)** | Producto entregado, con research completo junto al público real |
 | **[Instituto Kuba · branding académico](https://caiobragadesigner.framer.website/works/kuba)** | Extensión de la marca Kuba Áudio hacia un instituto social de educación musical: concepto, sistema de logo, paleta, tipografía y brandbook completo |
+| **[Boticário · guía de tono con IA (proyecto académico)](https://caiobragadesigner.framer.website/works/o-boticario)** | Diez entrevistas y card sorting llevaron a un nuevo mapa del sitio, pantallas del flujo de compra y 11 wireframes de una guía de tono de base con IA. En grupo, sin vínculo con la marca |
+| **[Letterboxd · investigación de campo (proyecto académico)](https://caiobragadesigner.framer.website/works/letterboxd)** | Cinco entrevistas en profundidad refinaron la hipótesis inicial y generaron cinco oportunidades de rediseño priorizadas. En grupo, sin vínculo con la marca |
+| **[Trilhas · UX research en salud mental pública (proyecto académico)](https://caiobragadesigner.framer.website/works/trilhas)** | Cocreación que redefinió el público y el problema: identidad, sitio, informe y plantillas de slides. En grupo, sin vínculo con el proyecto |
 
 ---
 
@@ -76,6 +80,8 @@ Uso **Claude Code como entorno de trabajo**, con un método propio para que la I
 | **projects-documentation** | Sincroniza todos los proyectos en curso con Notion, una página por proyecto |
 | **weekly-review** | Genera el resumen semanal en Notion a partir de las daily notes |
 | **ouvir-audio** | Transcribe y resume audios y videos de clientes en portugués |
+| **padronizar-projeto** | Organiza por primera vez la carpeta y la documentación de un proyecto, con backup y verificación |
+| **fim-de-sessao** | Cierra la sesión con la documentación al día, archivos en su lugar, backup y commit solo de los docs |
 
 **Harness**
 
@@ -90,7 +96,7 @@ Uso **Claude Code como entorno de trabajo**, con un método propio para que la I
 ## Estudiando ahora
 
 **MBA en UX Design, Arquitectura de la Información y Usabilidad · Instituto Infnet**<br>
-Materia actual: **Diseño de Interacción con IA**. Proyecto en grupo: rediseño de un e-commerce de belleza con IA explicable bajo demanda, del modelado de usuarios y la estrategia de experiencia a los mapas AS-IS y TO-BE, con 11 pantallas de wireframe que cubren el flujo principal, los alternativos y las excepciones.
+Materia más reciente: **Diseño de Interacción con IA**. Proyecto en grupo: rediseño de un e-commerce de belleza con IA explicable bajo demanda, del modelado de usuarios y la estrategia de experiencia a los mapas AS-IS y TO-BE, con 11 pantallas de wireframe que cubren el flujo principal, los alternativos y las excepciones.
 
 ---
 
@@ -135,7 +141,7 @@ Materia actual: **Diseño de Interacción con IA**. Proyecto en grupo: rediseño
 
 ## Idiomas
 
-**Portugués** nativo · **Inglés** intermedio (B1), en evolución hacia business y tech · **Español** básico, conversacional
+**Portugués** nativo · **Inglés** intermedio (B1), en evolución hacia business y tech · **Español** intermedio
 
 ---
 
@@ -150,4 +156,4 @@ Abierto a conversar sobre Product Design, Design Systems y diseño con IA, y a p
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/caiobragadesigner) &nbsp;&nbsp;
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5585981509581)
 
-<sub>São Paulo, Brasil · esposo y padre de dos princesas</sub>
+<sub>Bragança Paulista, SP, Brasil · esposo y padre de dos princesas</sub>

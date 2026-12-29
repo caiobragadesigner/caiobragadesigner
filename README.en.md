@@ -20,9 +20,9 @@ I'm currently a **Senior Product Designer at AVLA Seguros**, studying for an **M
 
 ## By the numbers
 
-| 15 years | 20 projects | 20+ | 5 skills |
+| 15 years | 20 projects | 20+ | 7 skills |
 | :---: | :---: | :---: | :---: |
-| of experience in Design | maintained in 2026 | websites, platforms and apps shipped | written for Claude Code |
+| of experience in Design | actively maintained | websites, platforms and apps shipped | written for Claude Code |
 
 The work ranges from corporate websites and landing pages to membership platforms, student portals with admin dashboards, a PWA CRM and a personal finance app. Design, front-end and deployment are all mine.
 
@@ -32,14 +32,18 @@ The work ranges from corporate websites and landing pages to membership platform
 
 | Case | Outcome |
 | :--- | :--- |
-| **[Surfbee · autonomous water measurement vehicles (Australia)](https://www.surfbee.io)** | Corporate website redesign, new knowledge base and Surfbee Hive, a lead and editorial management app. Website and app both live. Design and code |
-| **[Astroline · international logistics](https://astroline.com.br)** | New corporate website in Portuguese, English and Spanish, live since December 2026. Design and code, with Astro, GSAP and Three.js |
+| **[Surfbee · autonomous water measurement vehicles (Australia)](https://caiobragadesigner.framer.website/works/surfbee)** | Corporate website redesign, new knowledge base and Surfbee Hive, a lead and editorial management app. Website and app both live. Design and code. [Visit the website](https://www.surfbee.io) |
+| **[Astroline · international logistics](https://caiobragadesigner.framer.website/works/astroline)** | New corporate website in Portuguese, English and Spanish, live since December 2026. Design and code, with Astro, GSAP and Three.js. [Visit the website](https://astroline.com.br) |
+| **[Divinamente · mental health and Christian faith](https://caiobragadesigner.framer.website/works/divinamente)** | Courses, clinic, community, events and store, once spread over three addresses, now in one website, live since October 2026. Research, design system and code |
 | **[CCA® · Brazil's first regulated crypto certification](https://caiobragadesigner.framer.website/works/cca)** | 96% student satisfaction · 0.17% churn · 1,200+ certified professionals |
 | **[BlockTrends App · crypto education platform](https://caiobragadesigner.framer.website/works/btapp)** | 27k+ students · 501k+ active users · group-wide design system |
 | **[CriptoMasterClass · visual design](https://caiobragadesigner.framer.website/works/cmc)** | Sales 23% above market benchmark |
 | **[QR Capital website · UX/UI](https://caiobragadesigner.framer.website/works/qrcapital)** | Consistent identity across every digital touchpoint of the holding |
 | **[Designianos · technical English for designers](https://caiobragadesigner.framer.website/works/designianos)** | Shipped product, backed by full research with real users |
 | **[Instituto Kuba · academic branding](https://caiobragadesigner.framer.website/works/kuba)** | Brand extension of Kuba Áudio into a music education social institute: concept, logo system, palette, typography and full brandbook |
+| **[Boticário · AI shade guide (academic project)](https://caiobragadesigner.framer.website/works/o-boticario)** | Ten interviews and a card sort led to a new sitemap, purchase flow screens and 11 wireframes of an AI foundation shade guide. Group work, not affiliated with the brand |
+| **[Letterboxd · field research (academic project)](https://caiobragadesigner.framer.website/works/letterboxd)** | Five in-depth interviews refined the first hypothesis and led to five prioritized redesign opportunities. Group work, not affiliated with the brand |
+| **[Trilhas · UX research in public mental health (academic project)](https://caiobragadesigner.framer.website/works/trilhas)** | Co-creation that redefined the audience and the problem: identity, website, report and slide templates. Group work, not affiliated with the project |
 
 ---
 
@@ -76,6 +80,8 @@ I use **Claude Code as my working environment**, with my own method so the AI ex
 | **projects-documentation** | Syncs every active project to Notion, one page per project |
 | **weekly-review** | Builds the weekly overview in Notion from daily notes |
 | **ouvir-audio** | Transcribes and summarizes client audio and video in Portuguese |
+| **padronizar-projeto** | Sets up a project's folder and documentation for the first time, with backup and checks |
+| **fim-de-sessao** | Closes a session with docs up to date, files in place, a backup and a docs-only commit |
 
 **Harness**
 
@@ -90,7 +96,7 @@ I use **Claude Code as my working environment**, with my own method so the AI ex
 ## Currently studying
 
 **MBA in UX Design, Information Architecture and Usability · Instituto Infnet**<br>
-Current course: **Interaction Design with AI**. Group project: redesigning a beauty e-commerce with on-demand explainable AI, from user modeling and experience strategy to AS-IS and TO-BE maps, with 11 wireframe screens covering the main flow, alternative flows and exceptions.
+Most recent course: **Interaction Design with AI**. Group project: redesigning a beauty e-commerce with on-demand explainable AI, from user modeling and experience strategy to AS-IS and TO-BE maps, with 11 wireframe screens covering the main flow, alternative flows and exceptions.
 
 ---
 
@@ -135,7 +141,7 @@ Current course: **Interaction Design with AI**. Group project: redesigning a bea
 
 ## Languages
 
-**Portuguese** native · **English** intermediate (B1), growing toward business and tech fluency · **Spanish** basic, conversational
+**Portuguese** native · **English** intermediate (B1), growing toward business and tech fluency · **Spanish** intermediate
 
 ---
 
@@ -150,4 +156,4 @@ Open to conversations about Product Design, Design Systems and AI-assisted desig
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/caiobragadesigner) &nbsp;&nbsp;
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5585981509581)
 
-<sub>São Paulo, Brazil · husband and father of two princesses</sub>
+<sub>Bragança Paulista, SP, Brazil · husband and father of two princesses</sub>
